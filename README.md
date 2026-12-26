@@ -2,15 +2,14 @@
 
 ![Godot 4.5.1](https://img.shields.io/badge/Godot-4.5.1-478CBF?logo=godotengine&logoColor=white)
 ![Platform: Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
-Android games made with stable versions of the Godot engine. The project files are on Google Drive.
+Android games made with stable versions of the Godot engine.
 
-| Game | Features | Download |
+| | Game | What you'll find |
 | --- | --- | --- |
-| 🗡️ **Adventures of Kobe** (my first mobile game) | Run, attack, collect | [Google Drive](https://drive.google.com/drive/folders/1YtliZwLPDzji4yXT6c2MTAf0ElHz81mi?usp=drive_link) |
-| 🏃 **Village Run** | Run, collect, scoreboard | [Google Drive](https://drive.google.com/drive/folders/1akodzWwBuykLYsnrx49wtnDEh1wv8nEn?usp=drive_link) |
+| <img src="adventures-of-kobe/screenshots/platforms.jpg" width="260" alt="Adventures of Kobe"> | [**Adventures of Kobe**](adventures-of-kobe/) | Run, attack, collect. Screenshots and APK |
+| <img src="village-run/screenshots/village.jpg" width="260" alt="Village Run"> | [**Village Run**](village-run/) | Run and collect coins. Full source code |
 
 ## 📝 License
 
-[MIT](LICENSE)
+Code is [MIT](LICENSE) licensed. Art and fonts belong to their original creators.
